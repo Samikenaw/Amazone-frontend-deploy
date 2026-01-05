@@ -1,0 +1,199 @@
+/* ================= PAGE WRAPPER ================= */
+.orders {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 140px 20px 40px; /* space for fixed header */
+  background-color: #f3f3f3;
+  min-height: 100vh;
+}
+
+/* ================= PAGE TITLE ================= */
+.orders h1 {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #0f1111;
+}
+
+/* Signed-in email */
+.email {
+  font-size: 14px;
+  color: #565959;
+  margin-bottom: 14px;
+}
+
+/* Main separator */
+.orders > hr {
+  border: none;
+  border-top: 1px solid #d5d9d9;
+  margin-bottom: 30px;
+}
+
+/* ================= ERROR MESSAGE ================= */
+.errorText {
+  color: #c40000;
+  margin-top: 20px;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* ================= EMPTY STATE ================= */
+.emptyState {
+  background-color: #ffffff;
+  margin-top: 40px;
+  padding: 60px 20px;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(15, 17, 17, 0.08);
+}
+
+.emptyImage {
+  width: 120px;
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+.emptyState h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+  color: #0f1111;
+  font-weight: 600;
+}
+
+.emptyState p {
+  font-size: 14px;
+  color: #565959;
+  margin-bottom: 22px;
+}
+
+/* Empty CTA */
+.shopBtn {
+  background-color: #ffd814;
+  border: 1px solid #fcd200;
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.shopBtn:hover {
+  background-color: #f7ca00;
+}
+
+/* ================= ORDER CARD ================= */
+.order {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 8px rgba(15, 17, 17, 0.08);
+}
+
+/* Order header */
+.orderHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.orderHeader span {
+  color: #0f1111;
+  font-weight: 600;
+}
+
+/* Order separator */
+.order hr {
+  border: none;
+  border-top: 1px solid #e7e7e7;
+  margin: 14px 0;
+}
+
+/* Order date */
+.date {
+  font-size: 13px;
+  color: #565959;
+  margin-bottom: 12px;
+}
+
+/* ================= ITEMS ================= */
+.items {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Single item */
+.item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.item img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  border: 1px solid #e7e7e7;
+  border-radius: 6px;
+  background-color: #ffffff;
+}
+
+/* Item text */
+.title {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 4px;
+  color: #0f1111;
+}
+
+.item p {
+  font-size: 14px;
+  color: #0f1111;
+}
+
+/* ================= OPTIONAL FOOTER ================= */
+.orderFooter {
+  margin-top: 16px;
+  text-align: right;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Order link */
+.orderLink {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 14px;
+  color: #007185;
+  text-decoration: none;
+}
+
+.orderLink:hover {
+  text-decoration: underline;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .orders {
+    padding-top: 160px; /* mobile header spacing */
+  }
+
+  .orderHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .item img {
+    width: 100%;
+    max-width: 120px;
+  }
+}

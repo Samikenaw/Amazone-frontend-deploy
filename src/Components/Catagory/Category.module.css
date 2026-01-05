@@ -1,0 +1,23 @@
+/* Category.module.css */
+/* .categoryContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: flex-start;
+  padding: 10px;
+} */
+
+.categoryContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center; /* center horizontally */
+  padding: 10px;
+}
+
+.categoryContainer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columns, equal width */
+  gap: 20px; /* space between cards */
+  padding: 0 20px; /* space on left and right */
+}

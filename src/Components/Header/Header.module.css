@@ -1,0 +1,193 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== FIXED WRAPPER (HEADER + SUBHEADER) ===== */
+.header-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: #131921; /* prevents transparency issues */
+}
+
+/* ===== TOP HEADER ===== */
+.header {
+  height: 60px;
+  background-color: #131921;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  color: white;
+}
+
+/* LEFT */
+.header__left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.header__logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #ff9900;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.header__location {
+  display: flex;
+  flex-direction: column;
+}
+
+.small {
+  font-size: 11px;
+  color: #ccc;
+}
+
+.bold {
+  font-size: 14px;
+  font-weight: bold;
+  color: white; /* ensures visibility */
+}
+
+/* SEARCH */
+.header__search {
+  display: flex;
+  flex: 1;
+  margin: 0 20px;
+  height: 40px;
+}
+
+.header__search select {
+  padding: 0 8px;
+  border: none;
+  background: #e6e6e6;
+}
+
+.header__search input {
+  flex: 1;
+  padding: 0 10px;
+  border: none;
+  outline: none;
+}
+
+.header__search button {
+  background: #febd69;
+  border: none;
+  padding: 0 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* RIGHT */
+.header__right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Shared style for both Link and Button */
+.header__option,
+.header__optionButton {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  text-decoration: none;
+  color: white; /* ensures text is visible */
+  background: none;
+  border: none;
+  font-family: inherit;
+}
+
+.header__option:hover,
+.header__optionButton:hover {
+  text-decoration: underline;
+}
+
+/* LANGUAGE */
+.language {
+  flex-direction: row;
+  align-items: center;
+  gap: 5px;
+}
+
+.flag {
+  width: 22px;
+  height: 14px;
+  object-fit: cover;
+  border: 1px solid #ccc;
+}
+
+/* CART */
+.header__cart {
+  position: relative;
+  cursor: pointer;
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Badge */
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: #f08804;
+  color: black;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+/* ===== SUBHEADER ===== */
+.subheader {
+  height: 40px;
+  background-color: #232f3e;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 15px;
+  color: white;
+  font-size: 14px;
+}
+
+.subheader a {
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.subheader a:hover {
+  text-decoration: underline;
+}
+
+.subheader__menu {
+  font-weight: bold;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .header {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 8px;
+  }
+
+  .header__search {
+    width: 100%;
+    margin: 8px 0 0;
+  }
+}
+:root {
+  --header-height: 100px;
+}
+
+

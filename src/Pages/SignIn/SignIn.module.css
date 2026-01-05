@@ -1,0 +1,147 @@
+.signinContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f3f3f3;
+}
+
+.signinBox {
+  background-color: white;
+  padding: 40px;
+  width: 350px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.signinLogo {
+  width: 100px;
+  margin-bottom: 20px;
+}
+
+.heading {
+  margin-bottom: 20px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.label {
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.input {
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.signinButton {
+  background-color: #f0c14b;
+  border: 1px solid #a88734;
+  border-radius: 3px;
+  padding: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.signinButton:hover {
+  background-color: #e2b33c;
+}
+
+.signinNote {
+  font-size: 11px;
+  color: #555;
+  margin: 15px 0;
+}
+
+.createAccountButton {
+  background-color: #e7e9ec;
+  border: 1px solid #adb1b8;
+  border-radius: 3px;
+  padding: 10px;
+  width: 100%;
+  cursor: pointer;
+}
+
+.createAccountButton:hover {
+  background-color: #d5d7db;
+}
+
+.signinContainer {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f3f3f3;
+}
+
+.loadingOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+.error {
+  color: red;
+  margin: 10px 0;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* Error message styling */
+.error {
+  color: red;
+  margin: 10px 0;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* Loading overlay */
+.loadingOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+.error {
+  color: #c40000;
+  background-color: #ffeaea;
+  border: 1px solid #c40000;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.info {
+  color: #0066c0;
+  background-color: #f0f7ff;
+  border: 1px solid #0066c0;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  margin-bottom: 15px;
+}

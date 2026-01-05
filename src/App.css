@@ -1,0 +1,15 @@
+:root {
+  --header-height: 100px;
+}
+
+.pageContent {
+  min-height: 70vh;
+  background-color: #f3f3f3;
+}
+
+/* Mobile header */
+@media (max-width: 768px) {
+  :root {
+    --header-height: 100px;
+  }
+}

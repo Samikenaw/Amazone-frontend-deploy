@@ -1,0 +1,39 @@
+/* CategoryCard.module.css */
+.categoryCard {
+  background-color: white;
+  border-radius: 4px;
+  overflow: hidden;
+  text-align: left;
+  padding: 10px;
+  cursor: pointer;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  width: 200px; /* adjust card width */
+}
+
+.categoryCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.categoryCard h3 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #111;
+}
+
+.categoryImage {
+  width: 100%;
+  height: auto;      /* allow height to adjust to image */
+  object-fit: contain; /* make sure the whole image fits */
+  margin-bottom: 8px;
+  display: block;
+}
+
+.categoryCard p {
+  font-size: 12px;
+  color: #007185;
+  font-weight: bold;
+  margin: 0;
+}

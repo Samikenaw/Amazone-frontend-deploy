@@ -1,0 +1,39 @@
+.carousel {
+  width: 100%;
+  height: 420px;
+  position: relative;
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+
+/* Amazon fade */
+.fadeBottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 120px;
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0),
+    #eaeded
+  );
+}
+
+@media (max-width: 768px) {
+  .carousel {
+    height: 220px;
+  }
+
+  .fadeBottom {
+    height: 80px;
+  }
+}
+
+

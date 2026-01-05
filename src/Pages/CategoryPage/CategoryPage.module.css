@@ -1,0 +1,42 @@
+.pageContent {
+  padding-top: 100px; /* 60px header + 40px subheader */
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.categoryTitle {
+  text-transform: capitalize;
+  margin-bottom: 20px;
+}
+
+/* Use grid for evenly distributed product cards */
+.productsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.productCard {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.productImage {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+}
+
+.productTitle {
+  font-size: 14px;
+  margin: 10px 0 5px;
+}
+
+.productPrice {
+  font-weight: bold;
+}
